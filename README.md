@@ -116,6 +116,16 @@
   <img src="assets/approach-dark.svg" alt="How I approach frontend work. Give components clear responsibilities and keep feature behavior easy to follow. Treat loading, empty, and error states as part of the feature. Think through the full user journey, including mobile and RTL/LTR behavior. Make implementation choices understandable to the next developer." width="100%">
 </picture>
 
+<a href="https://github.com/mmdbazooka#js-contribution-activity-description">
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/streak-mobile-dark.svg">
+  <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="assets/streak-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img src="assets/streak-dark.svg" alt="GitHub contribution streak, showing the total, current streak, and longest streak from the last 365 days. Open contribution activity." width="100%">
+</picture>
+</a>
+
 <a href="mailto:mmdbazooka@gmail.com">
 <picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/connect-mobile-dark.svg">
