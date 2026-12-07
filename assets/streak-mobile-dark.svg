@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="590" viewBox="0 0 600 590" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Contribution streak</title>
-  <desc id="desc">489 contributions in the last 365 days. Current streak: 26 days. Longest streak: 26 days.</desc>
+  <desc id="desc">488 contributions in the last 365 days. Current streak: 26 days. Longest streak: 26 days.</desc>
   <defs>
     <radialGradient id="glow">
       <stop stop-color="#425BFF" stop-opacity=".12"/>
@@ -16,7 +16,7 @@
     <text x="36" y="99" fill="#F3F3EE" font-size="34" font-weight="700">Contribution streak</text>
     <rect x="36.00" y="138" width="528.00" height="126" rx="15" fill="#171F2C" stroke="#30384A"/>
     <text x="60.00" y="172" fill="#91A1FF" font-size="20" font-weight="700">CONTRIBUTIONS</text>
-    <text x="60.00" y="216" fill="#F3F3EE" font-size="36" font-weight="700">489</text>
+    <text x="60.00" y="216" fill="#F3F3EE" font-size="36" font-weight="700">488</text>
     <text x="60.00" y="247" fill="#AEB9CA" font-size="24">Last 365 days</text>
     <rect x="36.00" y="282" width="528.00" height="126" rx="15" fill="#171F2C" stroke="#30384A"/>
     <text x="60.00" y="316" fill="#91A1FF" font-size="20" font-weight="700">CURRENT STREAK</text>
