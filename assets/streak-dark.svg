@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="344" viewBox="0 0 1200 344" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Contribution streak</title>
-  <desc id="desc">488 contributions in the last 365 days. Current streak: 26 days. Longest streak: 26 days.</desc>
+  <desc id="desc">495 contributions in the last 365 days. Current streak: 28 days. Longest streak: 28 days.</desc>
   <defs>
     <radialGradient id="glow">
       <stop stop-color="#425BFF" stop-opacity=".12"/>
@@ -16,15 +16,15 @@
     <text x="44" y="99" fill="#F3F3EE" font-size="36" font-weight="700">Contribution streak</text>
     <rect x="44.00" y="158" width="357.33" height="150" rx="15" fill="#171F2C" stroke="#30384A"/>
     <text x="68.00" y="192" fill="#91A1FF" font-size="20" font-weight="700">CONTRIBUTIONS</text>
-    <text x="68.00" y="236" fill="#F3F3EE" font-size="36" font-weight="700">488</text>
+    <text x="68.00" y="236" fill="#F3F3EE" font-size="36" font-weight="700">495</text>
     <text x="68.00" y="275" fill="#AEB9CA" font-size="23">Last 365 days</text>
     <rect x="421.33" y="158" width="357.33" height="150" rx="15" fill="#171F2C" stroke="#30384A"/>
     <text x="445.33" y="192" fill="#91A1FF" font-size="20" font-weight="700">CURRENT STREAK</text>
-    <text x="445.33" y="236" fill="#F3F3EE" font-size="36" font-weight="700">26 days</text>
-    <text x="445.33" y="275" fill="#AEB9CA" font-size="23">Nov 11 – Dec 6</text>
+    <text x="445.33" y="236" fill="#F3F3EE" font-size="36" font-weight="700">28 days</text>
+    <text x="445.33" y="275" fill="#AEB9CA" font-size="23">Nov 11 – Dec 8</text>
     <rect x="798.67" y="158" width="357.33" height="150" rx="15" fill="#171F2C" stroke="#30384A"/>
     <text x="822.67" y="192" fill="#91A1FF" font-size="20" font-weight="700">LONGEST STREAK</text>
-    <text x="822.67" y="236" fill="#F3F3EE" font-size="36" font-weight="700">26 days</text>
-    <text x="822.67" y="275" fill="#AEB9CA" font-size="23">Nov 11 – Dec 6</text>
+    <text x="822.67" y="236" fill="#F3F3EE" font-size="36" font-weight="700">28 days</text>
+    <text x="822.67" y="275" fill="#AEB9CA" font-size="23">Nov 11 – Dec 8</text>
   </g>
 </svg>
